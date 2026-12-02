@@ -1,0 +1,22 @@
+class Solution:
+    def productExceptSelf(self, nums: list[int]) -> list[int]:
+        # n = len(nums)
+        # ans = []
+        # for i in range (n):
+        #     product = 1
+        #     for j in range(n):
+        #         if i != j:
+        #             product *= nums[j]
+        #     ans.append(product)
+        # return ans
+        ans = [1] * len(nums)
+        prefix = 1
+        for i in range(len(nums)):
+            ans[i] = prefix
+            prefix *= nums[i]
+
+        suffix = 1
+        for i in range(len(nums) - 1, -1, -1):
+            ans[i] *= suffix
+            suffix *= nums[i]
+        return ans
