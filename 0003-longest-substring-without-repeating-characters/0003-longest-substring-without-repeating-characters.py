@@ -1,14 +1,17 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        last_seen = {}
+
+        di = {}
         left = 0
-        max_length = 0
+        ans = 0
+        for right in (range(len(s))):
+            if s[right] in di and di[s[right]] >= left:
+                left = di[s[right]] +1
+            di[s[right]] = right
 
-        for right, char in enumerate(s):
-            if char in last_seen and last_seen[char] >= left:
-                left = last_seen[char] + 1
+            ans = max(ans,right-left+1)
+        return ans
             
-            last_seen[char] = right
-            max_length = max(max_length, right - left + 1)
+         
 
-        return max_length
+
