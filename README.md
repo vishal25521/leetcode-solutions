@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/vishal25521/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0804-unique-morse-code-words](https://github.com/vishal25521/leetcode-solutions/tree/master/0804-unique-morse-code-words) |
 | [0811-subdomain-visit-count](https://github.com/vishal25521/leetcode-solutions/tree/master/0811-subdomain-visit-count) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vishal25521/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0811-subdomain-visit-count](https://github.com/vishal25521/leetcode-solutions/tree/master/0811-subdomain-visit-count) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/vishal25521/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/vishal25521/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1796-second-largest-digit-in-a-string](https://github.com/vishal25521/leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
